@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الوظائف والتدريب - جسر التعلم</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Almarai:wght@300;400;700;800&family=Tajawal:wght@300;400;500;700;800&family=Changa:wght@300;400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <a href="index.html" style="text-decoration: none; color: inherit;"><span data-ar="جسر التعلم" data-en="Learning Bridge">جسر التعلم</span></a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="technology.html" data-ar="التكنولوجيا" data-en="Technology">التكنولوجيا</a></li>
+                <li><a href="ai.html" data-ar="الذكاء الاصطناعي" data-en="AI">الذكاء الاصطناعي</a></li>
+                <li><a href="gamedesign.html" data-ar="تصميم الألعاب" data-en="Game Design">تصميم الألعاب</a></li>
+                <li><a href="sports.html" data-ar="الفنون الرياضية" data-en="Sports Arts">الفنون الرياضية</a></li>
+                <li><a href="webdev.html" data-ar="تصميم المواقع" data-en="Web Development">تصميم المواقع</a></li>
+                <li class="nav-dropdown">
+                    <a href="#" class="dropdown-toggle" data-ar="المزيد" data-en="More" id="moreToggle">
+                        المزيد <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu" id="moreDropdown">
+                        <li><a href="competitions.html" data-ar="المسابقات" data-en="Competitions">المسابقات</a></li>
+                        <li><a href="library.html" data-ar="المكتبة" data-en="Library">المكتبة</a></li>
+                        <li><a href="community.html" data-ar="المجتمع" data-en="Community">المجتمع</a></li>
+                        <li><a href="news.html" data-ar="الأخبار" data-en="News">الأخبار</a></li>
+                        <li><a href="jobs.html" data-ar="الوظائف" data-en="Jobs">الوظائف</a></li>
+                        <li><a href="statistics.html" data-ar="الإحصائيات" data-en="Statistics">الإحصائيات</a></li>
+                        <li><a href="settings.html" data-ar="الإعدادات" data-en="Settings">الإعدادات</a></li>
+                        <li><a href="developer.html" data-ar="المطور" data-en="Developer">المطور</a></li>
+                        <li><a href="reviews.html" data-ar="الآراء" data-en="Reviews">الآراء</a></li>
+                        <li><a href="support.html" data-ar="الدعم" data-en="Support">الدعم</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-toggle" id="searchToggle"><i class="fas fa-search"></i></button>
+                <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+                <button class="lang-toggle" id="langToggle"><i class="fas fa-language"></i><span>EN</span></button>
+                <button class="profile-btn" id="profileBtn"><i class="fas fa-user"></i></button>
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="jobs" class="jobs-section" style="padding-top: 100px;">
+        <div class="container">
+            <h2 class="section-title" data-ar="الوظائف والتدريب" data-en="Jobs & Internships">الوظائف والتدريب</h2>
+            
+            <div class="jobs-tabs">
+                <button class="job-tab-btn active" data-tab="jobs" data-ar="وظائف" data-en="Jobs">وظائف</button>
+                <button class="job-tab-btn" data-tab="internships" data-ar="تدريب" data-en="Internships">تدريب</button>
+                <button class="job-tab-btn" data-tab="cv" data-ar="السيرة الذاتية" data-en="CV">السيرة الذاتية</button>
+            </div>
+
+            <div class="job-tab-content active" id="jobs-tab">
+                <div class="jobs-grid">
+                    <div class="job-card">
+                        <h3 data-ar="مطور ويب Frontend" data-en="Frontend Web Developer">مطور ويب Frontend</h3>
+                        <p class="company" data-ar="شركة التقنية المتقدمة" data-en="Advanced Tech Company">شركة التقنية المتقدمة</p>
+                        <p class="location" data-ar="عمان، الأردن" data-en="Amman, Jordan">عمان، الأردن</p>
+                        <div class="job-tags">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                        </div>
+                        <button class="btn-apply" data-ar="تقديم" data-en="Apply">تقديم</button>
+                    </div>
+                    <div class="job-card">
+                        <h3 data-ar="مختص أمن سيبراني" data-en="Cybersecurity Specialist">مختص أمن سيبراني</h3>
+                        <p class="company" data-ar="شركة الأمن الرقمي" data-en="Digital Security Company">شركة الأمن الرقمي</p>
+                        <p class="location" data-ar="عمان، الأردن" data-en="Amman, Jordan">عمان، الأردن</p>
+                        <div class="job-tags">
+                            <span>Security</span>
+                            <span>Network</span>
+                            <span>Kali Linux</span>
+                        </div>
+                        <button class="btn-apply" data-ar="تقديم" data-en="Apply">تقديم</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="job-tab-content" id="internships-tab">
+                <div class="internships-grid">
+                    <div class="internship-card">
+                        <h3 data-ar="تدريب في تطوير الويب" data-en="Web Development Internship">تدريب في تطوير الويب</h3>
+                        <p data-ar="فرصة تدريب لمدة 3 أشهر في شركة رائدة" data-en="3-month internship opportunity at a leading company">فرصة تدريب لمدة 3 أشهر في شركة رائدة</p>
+                        <button class="btn-apply" data-ar="تقديم" data-en="Apply">تقديم</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="job-tab-content" id="cv-tab">
+                <div class="cv-builder">
+                    <h3 data-ar="منشئ السيرة الذاتية" data-en="CV Builder">منشئ السيرة الذاتية</h3>
+                    <p data-ar="أنشئ سيرة ذاتية احترافية بسهولة" data-en="Create a professional CV easily">أنشئ سيرة ذاتية احترافية بسهولة</p>
+                    <button class="btn-create-cv" data-ar="إنشاء سيرة ذاتية" data-en="Create CV">إنشاء سيرة ذاتية</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-ar="البروفايل الشخصي" data-en="Personal Profile">البروفايل الشخصي</h2>
+            <div class="profile-form">
+                <div class="form-group"><label data-ar="الاسم" data-en="Name">الاسم</label><input type="text" id="profileName" placeholder="أدخل اسمك"></div>
+                <div class="form-group"><label data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label><input type="email" id="profileEmail" placeholder="example@email.com"></div>
+                <div class="form-group"><label data-ar="التخصص" data-en="Specialization">التخصص</label>
+                    <select id="profileSpecialization">
+                        <option value="tech" data-ar="تكنولوجيا" data-en="Technology">تكنولوجيا</option>
+                        <option value="ai" data-ar="ذكاء اصطناعي" data-en="AI">ذكاء اصطناعي</option>
+                        <option value="gamedesign" data-ar="تصميم ألعاب" data-en="Game Design">تصميم ألعاب</option>
+                        <option value="sports" data-ar="رياضة" data-en="Sports">رياضة</option>
+                        <option value="webdev" data-ar="برمجة" data-en="Programming">برمجة</option>
+                    </select>
+                </div>
+                <button class="btn-save-profile" data-ar="حفظ" data-en="Save">حفظ</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-ar="جسر التعلم" data-en="Learning Bridge">جسر التعلم</h3>
+                    <p data-ar="منصة تعليمية شاملة للتكنولوجيا والرياضة" data-en="Comprehensive educational platform for technology and sports">منصة تعليمية شاملة للتكنولوجيا والرياضة</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="jobs.html" data-ar="الوظائف" data-en="Jobs">الوظائف</a></li>
+                        <li><a href="support.html" data-ar="الدعم" data-en="Support">الدعم</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+                    <a href="https://www.instagram.com/1_.1.1_.1/?igsh=N2tpMmJuMWNrOWJ5#" target="_blank" class="social-link"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-ar="© 2024 جسر التعلم. جميع الحقوق محفوظة." data-en="© 2024 Learning Bridge. All rights reserved.">© 2024 جسر التعلم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal -->
+    <div id="searchModal" class="modal">
+        <div class="modal-content search-modal">
+            <span class="close">&times;</span>
+            <h2 data-ar="البحث" data-en="Search">البحث</h2>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="ابحث عن..." data-ar-placeholder="ابحث عن..." data-en-placeholder="Search for..." autocomplete="off">
+                <button id="searchBtn" type="button"><i class="fas fa-search"></i></button>
+            </div>
+            <div id="searchResults" class="search-results">
+                <p style="text-align: center; color: var(--text-gray); padding: 2rem;" data-ar="اكتب للبحث..." data-en="Type to search...">اكتب للبحث...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bookmarks Modal -->
+    <div id="bookmarksModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-ar="الإشارات المرجعية" data-en="Bookmarks">الإشارات المرجعية</h2>
+            <div id="bookmarksList" class="bookmarks-list">
+                <p style="text-align: center; color: var(--text-gray); padding: 2rem;" data-ar="لا توجد إشارات مرجعية بعد" data-en="No bookmarks yet">لا توجد إشارات مرجعية بعد</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notifications -->
+    <div id="notifications" class="notifications-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
